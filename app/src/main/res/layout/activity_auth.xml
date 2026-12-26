@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="serif"
+        android:text="GEM"
+        android:textColor="@color/ink_primary"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="monospace"
+        android:text="PERSONAL E-INK ASSISTANT"
+        android:textColor="@color/ink_secondary"
+        android:textSize="12sp" />
+
+    <View
+        android:layout_width="160dp"
+        android:layout_height="1.5dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"
+        android:background="@color/border_stroke" />
+
+    <Button
+        android:id="@+id/btn_google_sign_in"
+        style="@style/EinkButton"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="SIGN IN WITH GOOGLE" />
+
+    <TextView
+        android:id="@+id/tv_auth_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:textColor="@color/ink_secondary"
+        android:textSize="12sp" />
+</LinearLayout>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Theme Switch -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="APPEARANCE"
+            android:textColor="@color/ink_secondary"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btn_toggle_theme"
+            style="@style/EinkButton"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="6dp"
+            android:text="THEME: [LIGHT]" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1.5dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_eink_divider" />
+
+        <!-- AI Provider & Model -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="AI PROVIDER &amp; MODEL"
+            android:textColor="@color/ink_secondary"
+            android:textSize="11sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_provider_gemini"
+                style="@style/EinkButton"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:text="GEMINI" />
+
+            <Button
+                android:id="@+id/btn_provider_groq"
+                style="@style/EinkButton"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:text="GROQ" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/et_model_id"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_eink_box"
+            android:fontFamily="monospace"
+            android:hint="Model ID"
+            android:inputType="text"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:textColor="@color/ink_primary"
+            android:textColorHint="@color/ink_secondary"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/et_api_key"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_eink_box"
+            android:fontFamily="monospace"
+            android:hint="BYO API Key (optional)"
+            android:inputType="textPassword"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:textColor="@color/ink_primary"
+            android:textColorHint="@color/ink_secondary"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btn_save_ai"
+            style="@style/EinkButton"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="10dp"
+            android:text="SAVE AI CONFIG" />
+
+        <TextView
+            android:id="@+id/tv_settings_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="monospace"
+            android:textColor="@color/ink_secondary"
+            android:textSize="11sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1.5dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_eink_divider" />
+
+        <!-- Account -->
+        <TextView
+            android:id="@+id/tv_account_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="ACCOUNT"
+            android:textColor="@color/ink_secondary"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btn_sign_out"
+            style="@style/EinkButton"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="8dp"
+            android:text="SIGN OUT" />
+
+        <Button
+            android:id="@+id/btn_delete_account"
+            style="@style/EinkButton"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="8dp"
+            android:text="DELETE ACCOUNT" />
+    </LinearLayout>
+</ScrollView>

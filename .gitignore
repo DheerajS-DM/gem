@@ -1,0 +1,18 @@
+# Secrets & Local Config (NEVER commit)
+local.properties
+app/google-services.json
+*.jks
+*.keystore
+
+# Gradle & Build outputs
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IDE
+*.iml
+.idea/
+.DS_Store

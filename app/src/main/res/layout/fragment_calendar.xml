@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:orientation="vertical">
+
+    <CalendarView
+        android:id="@+id/calendar_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_primary" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1.5dp"
+        android:background="@drawable/bg_eink_divider" />
+
+    <TextView
+        android:id="@+id/tv_events_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:paddingStart="12dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="4dp"
+        android:text="EVENTS"
+        android:textColor="@color/ink_primary"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_calendar_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:textColor="@color/ink_secondary"
+        android:textSize="11sp"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_events"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1.5dp"
+        android:background="@drawable/bg_eink_divider" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <EditText
+            android:id="@+id/et_calendar_input"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_eink_box"
+            android:fontFamily="serif"
+            android:hint="Add or move event..."
+            android:imeOptions="actionSend"
+            android:inputType="text"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:textColor="@color/ink_primary"
+            android:textColorHint="@color/ink_secondary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btn_mic"
+            style="@style/EinkButton"
+            android:layout_width="44dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="6dp"
+            android:text="MIC"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btn_cam"
+            style="@style/EinkButton"
+            android:layout_width="44dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="6dp"
+            android:text="CAM"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btn_clip"
+            style="@style/EinkButton"
+            android:layout_width="44dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="6dp"
+            android:text="CLIP"
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btn_calendar_send"
+            style="@style/EinkButton"
+            android:layout_width="52dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="6dp"
+            android:text="SEND"
+            android:textSize="10sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#0A0A0A</color>
+    <color name="bg_surface">#141414</color>
+    <color name="ink_primary">#F0F0EC</color>
+    <color name="ink_secondary">#9A9A95</color>
+    <color name="border_stroke">#F0F0EC</color>
+</resources>

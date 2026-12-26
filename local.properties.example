@@ -1,0 +1,3 @@
+# Copy this file to local.properties and add your API keys (do not commit local.properties)
+GEMINI_API_KEY=
+GROQ_API_KEY=
